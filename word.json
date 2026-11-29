@@ -1,33 +1,28 @@
 {
-  "url": "https://www.treccani.it/vocabolario/anatema/",
-  "lemma": "anatèma",
+  "url": "https://www.treccani.it/vocabolario/contumace/",
+  "lemma": "contumace",
   "pos": "",
-  "etimo": "[dal lat. tardo anathēma e anathĕma, gr. ἀνάϑημα «offerta votiva», poi ἀνάϑεμα «maledizione», der. di ἀνατίϑημι «dedicare»]",
+  "etimo": "[dal lat. contŭmax -acis «arrogante, ostinato, renitente a una citazione o sentenza»]",
   "etimo_links": [],
   "senses": [
     {
       "num": "1",
-      "gloss": "Presso i Greci, offerta deposta nel tempio di una divinità, e costituita in origine da frutta o da animali, più tardi anche da armi, statue, ecc",
+      "gloss": "Imputato in un processo penale o parte in un processo civile che si trovino in situazione di contumacia",
       "qual": ""
     },
     {
       "num": "2",
-      "gloss": "Nel Cristianesimo, bando dalla Chiesa, scomunica, soprattutto in quanto rivolta contro eretici e scismatici",
+      "gloss": "Disobbediente agli ordini, protervo, indocile, che non si sottomette",
       "qual": ""
     }
   ],
   "derived": [],
   "opera": "Vocabolario on line",
-  "fetched": "2026-11-28T08:03:19.540103",
-  "today": "2026-11-28",
+  "fetched": "2026-11-29T07:38:19.164003",
+  "today": "2026-11-29",
   "etimo_source": "lat.",
-  "etimo_comps": [
-    {
-      "form": "ἀνατίϑημι",
-      "gloss": "dedicare"
-    }
-  ],
+  "etimo_comps": [],
   "etimo_xref": "",
-  "syllabic": "ana·tè·ma",
-  "stress": 4
+  "syllabic": "con·tu·má·ce",
+  "stress": 6
 }
