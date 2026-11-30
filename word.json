@@ -1,28 +1,22 @@
 {
-  "url": "https://www.treccani.it/vocabolario/contumace/",
-  "lemma": "contumace",
+  "url": "https://www.treccani.it/vocabolario/fato/",
+  "lemma": "fato",
   "pos": "",
-  "etimo": "[dal lat. contŭmax -acis «arrogante, ostinato, renitente a una citazione o sentenza»]",
+  "etimo": "[dal lat. fatum, der. di fari «dire, parlare»]",
   "etimo_links": [],
-  "senses": [
-    {
-      "num": "1",
-      "gloss": "Imputato in un processo penale o parte in un processo civile che si trovino in situazione di contumacia",
-      "qual": ""
-    },
-    {
-      "num": "2",
-      "gloss": "Disobbediente agli ordini, protervo, indocile, che non si sottomette",
-      "qual": ""
-    }
-  ],
+  "senses": [],
   "derived": [],
   "opera": "Vocabolario on line",
-  "fetched": "2026-11-29T07:38:19.164003",
-  "today": "2026-11-29",
-  "etimo_source": "lat.",
-  "etimo_comps": [],
+  "fetched": "2026-11-30T07:42:00.630119",
+  "today": "2026-11-30",
+  "etimo_source": "lat. fatum",
+  "etimo_comps": [
+    {
+      "form": "fari",
+      "gloss": "dire, parlare"
+    }
+  ],
   "etimo_xref": "",
-  "syllabic": "con·tu·má·ce",
-  "stress": 6
+  "syllabic": "fá·to",
+  "stress": 1
 }
