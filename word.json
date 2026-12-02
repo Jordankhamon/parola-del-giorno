@@ -1,22 +1,17 @@
 {
-  "url": "https://www.treccani.it/vocabolario/fato/",
-  "lemma": "fato",
+  "url": "https://www.treccani.it/vocabolario/fola1/",
+  "lemma": "fòla",
   "pos": "",
-  "etimo": "[dal lat. fatum, der. di fari «dire, parlare»]",
+  "etimo": "[lat. fabŭla: v. favola1]",
   "etimo_links": [],
   "senses": [],
   "derived": [],
   "opera": "Vocabolario on line",
-  "fetched": "2026-11-30T07:42:00.630119",
-  "today": "2026-11-30",
-  "etimo_source": "lat. fatum",
-  "etimo_comps": [
-    {
-      "form": "fari",
-      "gloss": "dire, parlare"
-    }
-  ],
-  "etimo_xref": "",
-  "syllabic": "fá·to",
+  "fetched": "2026-12-02T07:31:22.419684",
+  "today": "2026-12-02",
+  "etimo_source": "lat.",
+  "etimo_comps": [],
+  "etimo_xref": "favola",
+  "syllabic": "fò·la",
   "stress": 1
 }
