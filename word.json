@@ -1,17 +1,28 @@
 {
-  "url": "https://www.treccani.it/vocabolario/fola1/",
-  "lemma": "fòla",
+  "url": "https://www.treccani.it/vocabolario/trappola/",
+  "lemma": "tràppola",
   "pos": "",
-  "etimo": "[lat. fabŭla: v. favola1]",
+  "etimo": "[dal franco *trappa, da cui il fr. trappe «trappola»]",
   "etimo_links": [],
-  "senses": [],
+  "senses": [
+    {
+      "num": "2",
+      "gloss": "In botanica, fiori (a) trappola, quelli che presentano adattamenti morfologici idonei a trattenere temporaneamente i pronubi, soprattutto insetti, fino a quando non sia avvenuta l’impollinaz",
+      "qual": ""
+    },
+    {
+      "num": "3",
+      "gloss": "In pollicoltura, nido trappola, cassetta che si chiude quando la gallina è entrata, e serve per controllare la deposizione delle uova di ogni singola gallina",
+      "qual": ""
+    }
+  ],
   "derived": [],
   "opera": "Vocabolario on line",
-  "fetched": "2026-12-02T07:31:22.419684",
-  "today": "2026-12-02",
-  "etimo_source": "lat.",
+  "fetched": "2026-12-05T07:30:48.501576",
+  "today": "2026-12-05",
+  "etimo_source": "fr.",
   "etimo_comps": [],
-  "etimo_xref": "favola",
-  "syllabic": "fò·la",
-  "stress": 1
+  "etimo_xref": "",
+  "syllabic": "trap·pó·la",
+  "stress": 5
 }
