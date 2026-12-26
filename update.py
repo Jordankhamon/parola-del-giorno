@@ -18,17 +18,33 @@ def strip_html(s):
     return re.sub(r"\s+", " ", s).strip()
 
 def today_word_url():
-    """Link della parola del giorno dalla component 'Today' dell'homepage."""
+    """Link della parola del giorno dall'homepage Treccani.
+    Struttura 2026-12: card elementsCards {"link":{"url":"/vocabolario/..."},
+    ..., "label":"Parola del giorno"}; la component 'Today' non contiene più
+    link (solo items: poesia/accadde/nati/citazione)."""
     h = get("https://www.treccani.it/")
+    # 1) JSON: cerca l'etichetta e prendi l'url vocabolario più vicino prima di essa
+    for m in re.finditer(r'"label":"Parola del giorno"', h):
+        seg = h[max(0, m.start()-800):m.start()]
+        urls = re.findall(r'"url":"(/vocabolario/[^"]+?/)"', seg)
+        if urls:
+            return "https://www.treccani.it" + urls[-1]
+    # 2) anchor HTML vicino alla dicitura
+    for m in re.finditer(r"Parola del giorno", h):
+        seg = h[max(0, m.start()-1000):m.start()+300]
+        urls = re.findall(r'href="(/vocabolario/[^"?]+/)"', seg)
+        if urls:
+            return "https://www.treccani.it" + urls[0]
+    # 3) struttura vecchia (Today component con link inline)
     i = h.find('"component":"Today"')
-    if i < 0:
-        raise RuntimeError("component Today non trovata in homepage")
-    m = re.search(r'"url":"(https://www\.treccani\.it/vocabolario/[^"]+)"', h[i:i+8000])
-    if not m:
+    if i >= 0:
+        m = re.search(r'"url":"(https://www\.treccani\.it/vocabolario/[^"]+)"', h[i:i+8000])
+        if m:
+            return m.group(1)
         m = re.search(r'href="(/vocabolario/[^"?]+/)"', h[i-9000:i+100])
-        if not m: raise RuntimeError("link parola non trovato")
-        return "https://www.treccani.it" + m.group(1)
-    return m.group(1)
+        if m:
+            return "https://www.treccani.it" + m.group(1)
+    raise RuntimeError("link parola non trovato")
 
 def parse_entry(url):
     h = get(url)
