@@ -1,17 +1,41 @@
 {
-  "url": "https://www.treccani.it/vocabolario/pretto/",
-  "lemma": "prètto",
-  "pos": "agg.",
-  "etimo": "prob. forma sincopata di puretto, dim. di puro",
+  "url": "https://www.treccani.it/vocabolario/eccentrico/",
+  "lemma": "eccèntrico",
+  "pos": "",
+  "etimo": "[rifacimento del lat. tardo eccentrus, gr. ἔκκεντρος, comp. di ἐκ «fuori da» e κέντρον» centro»; il sign. fig. ricalca l’ingl. excentric o eccentric e il fr. excentrique]",
   "etimo_links": [],
-  "senses": [],
+  "senses": [
+    {
+      "num": "1",
+      "gloss": "Che è fuori del centro, che non ha il medesimo centro",
+      "qual": ""
+    },
+    {
+      "num": "2",
+      "gloss": "Riferito a persona o agli atti e al comportamento di una persona, bizzarro, stravagante, che si allontana dai modi comuni",
+      "qual": ""
+    }
+  ],
   "derived": [],
   "opera": "Vocabolario on line",
-  "fetched": "2026-12-26T10:00:21.783650",
-  "today": "2026-12-26",
-  "etimo_source": "prob. forma sincopata di puretto",
-  "etimo_comps": [],
+  "fetched": "2026-12-29T07:35:12.967044",
+  "today": "2026-12-29",
+  "etimo_source": "lat. tardo eccentrus",
+  "etimo_comps": [
+    {
+      "form": "ἐκ",
+      "gloss": "fuori da"
+    },
+    {
+      "form": "κέντρον» centro»; il sign. fig. ricalca l’ingl. excentric o eccentric",
+      "gloss": ""
+    },
+    {
+      "form": "il fr. excentrique]",
+      "gloss": ""
+    }
+  ],
   "etimo_xref": "",
-  "syllabic": "prèt·to",
-  "stress": 2
+  "syllabic": "ec·cèn·tri·co",
+  "stress": 3
 }
