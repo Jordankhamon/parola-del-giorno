@@ -1,17 +1,37 @@
 {
-  "url": "https://www.treccani.it/vocabolario/bislacco/",
-  "lemma": "bislacco",
-  "pos": "agg.",
-  "etimo": "forse dal ven. bislaco, soprannome che si dava ai Veneti del Friuli e agli Slavi dell’Istria, dallo slov. bezjak «sciocco»",
+  "url": "https://www.treccani.it/vocabolario/squisito/",
+  "lemma": "squiṡito",
+  "pos": "",
+  "etimo": "[dal lat. exquisitus, part. pass. di exquirĕre «ricercare», comp. di ex- e quaerĕre «cercare»]",
   "etimo_links": [],
-  "senses": [],
+  "senses": [
+    {
+      "num": "1",
+      "gloss": "Singolarmente delicato e fine, riferito a cibi o bevande assai gradevoli e gustosi",
+      "qual": ""
+    },
+    {
+      "num": "2",
+      "gloss": "Con accezione partic",
+      "qual": ""
+    }
+  ],
   "derived": [],
   "opera": "Vocabolario on line",
-  "fetched": "2026-12-30T07:31:03.871393",
-  "today": "2026-12-30",
-  "etimo_source": "forse dal ven. bislaco",
-  "etimo_comps": [],
-  "etimo_xref": "bezjak",
-  "syllabic": "bi·slác·co",
-  "stress": 4
+  "fetched": "2026-12-31T07:30:53.543328",
+  "today": "2026-12-31",
+  "etimo_source": "lat. exquisitus",
+  "etimo_comps": [
+    {
+      "form": "ex-",
+      "gloss": ""
+    },
+    {
+      "form": "quaerĕre",
+      "gloss": "cercare"
+    }
+  ],
+  "etimo_xref": "",
+  "syllabic": "squiṡí·to",
+  "stress": 5
 }
