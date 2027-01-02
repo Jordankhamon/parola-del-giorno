@@ -1,37 +1,17 @@
 {
-  "url": "https://www.treccani.it/vocabolario/squisito/",
-  "lemma": "squiṡito",
+  "url": "https://www.treccani.it/vocabolario/tralice/",
+  "lemma": "tralice",
   "pos": "",
-  "etimo": "[dal lat. exquisitus, part. pass. di exquirĕre «ricercare», comp. di ex- e quaerĕre «cercare»]",
+  "etimo": "[lo stesso etimo di traliccio, ma il rapporto semantico non è chiaro]",
   "etimo_links": [],
-  "senses": [
-    {
-      "num": "1",
-      "gloss": "Singolarmente delicato e fine, riferito a cibi o bevande assai gradevoli e gustosi",
-      "qual": ""
-    },
-    {
-      "num": "2",
-      "gloss": "Con accezione partic",
-      "qual": ""
-    }
-  ],
+  "senses": [],
   "derived": [],
   "opera": "Vocabolario on line",
-  "fetched": "2027-01-01T07:30:46.636684",
-  "today": "2027-01-01",
-  "etimo_source": "lat. exquisitus",
-  "etimo_comps": [
-    {
-      "form": "ex-",
-      "gloss": ""
-    },
-    {
-      "form": "quaerĕre",
-      "gloss": "cercare"
-    }
-  ],
+  "fetched": "2027-01-02T07:30:44.818423",
+  "today": "2027-01-02",
+  "etimo_source": "[lo stesso etimo di traliccio",
+  "etimo_comps": [],
   "etimo_xref": "",
-  "syllabic": "squiṡí·to",
-  "stress": 5
+  "syllabic": "tra·lí·ce",
+  "stress": 4
 }
